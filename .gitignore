@@ -1,0 +1,14 @@
+# dependencies
+/node_modules
+/.parcel-cache
+
+# build files
+dist
+.cache
+
+# system files
+.DS_Store
+Thumbs.db
+
+# VSCode settings
+.vscode/
